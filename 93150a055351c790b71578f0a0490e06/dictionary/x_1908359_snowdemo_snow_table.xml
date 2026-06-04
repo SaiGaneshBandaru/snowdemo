@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="9cb3c7855359c790b71578f0a0490e64" label="snow table" max_length="40" name="x_1908359_snowdemo_snow_table" type="collection"/>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="9cb3c7855359c790b71578f0a0490e64" label="snow table" max_length="40" name="x_1908359_snowdemo_snow_table" type="collection">
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element label="Department" max_length="40" name="department" type="string"/>
+    </element>
 </database>
